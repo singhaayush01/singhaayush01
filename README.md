@@ -6,118 +6,84 @@
 <h1 align="center">Hi, I'm Aayush Kumar Singh 👋</h1>
 
 <p align="center">
-  <b>Software Development Engineer | Java • Spring Boot • Backend & Full-Stack</b>
+  <b>QA Automation Engineer | Java • Selenium • Appium • API Testing</b>
 </p>
 
 <p align="center">
-  Building reliable APIs, scalable applications, and practical AI projects.
+  Building scalable test automation frameworks for banking platforms, plus practical AI projects on the side.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aayush-kumar-singh-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/singhaayush01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:asingh19@student.ysu.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:aksdev4449@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="./Aayush_Kumar_Singh_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-success?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
 </p>
-
 
 ---
 
 ## 🧑‍💻 About Me
 
-I'm a software developer focused on **Java, Spring Boot, REST APIs, microservices, and AWS**. I also work with **React and TypeScript** and enjoy building **AI applications** using Python, FastAPI, and RAG.
+I'm a **QA Automation Engineer with 3+ years of experience** designing and scaling test automation for **web, mobile, and API-based applications**, specializing in **banking and financial services**. I also build **AI projects** with Python, FastAPI, and RAG.
 
-- ⚙️ **Backend:** Java 17/21, Spring Boot, Spring WebFlux, REST APIs, Kafka
-- 🎨 **Frontend:** React, TypeScript, JavaScript, HTML, CSS
-- ☁️ **Cloud & Data:** AWS, PostgreSQL, Redis, Docker
-- 🧪 **Testing & Delivery:** JUnit, Mockito, Jenkins, GitHub Actions
+- 🧪 **Automation:** Selenium WebDriver, Appium, Selenium Grid, TestNG, JUnit, Cucumber, Page Object Model
+- 🔌 **API & Performance:** REST Assured, Postman, Apache JMeter
+- 🔐 **Security:** OWASP ZAP, SonarQube, PCI-DSS validation
+- ⚙️ **CI/CD & Cloud:** Jenkins, GitLab CI/CD, Docker, Kubernetes, AWS EC2
+- 🗄️ **Data:** SQL, SQL Server, MySQL, PostgreSQL, Apache POI
 
 ---
 
 ## 💼 Professional Experience
 
-### <img src="https://img.shields.io/badge/JPMorgan_Chase-117ACA?style=flat-square&logo=jpmorganchase&logoColor=white" alt="JPMorgan Chase" /> Software Development Engineer
+### <img src="https://img.shields.io/badge/Bank_of_America-E31837?style=flat-square&logo=bankofamerica&logoColor=white" alt="Bank of America" /> QA Automation Engineer
 `Mar 2024 – Present`
 
-- 💳 Built a payment orchestration service with **Java 21, Spring Boot, and AWS** for transactions across multiple providers.
-- ⚡ Developed asynchronous APIs with **Spring WebFlux**, reducing peak-time latency from **300 ms → 95 ms**.
-- 🔁 Implemented **Kafka** retries and dead-letter queues, reducing repeated transaction failures by **22%**.
-- 🖥️ Improved checkout performance with **React and TypeScript**, reducing initial load time by **32%**.
-- 🚀 Optimized **PostgreSQL** and **Redis** workflows and automated deployments with **Jenkins** and **GitHub Actions**.
+- 📱 Built a scalable **Appium + Java** mobile automation framework for iOS and Android banking apps, reaching **95% coverage** of critical workflows.
+- 🧾 Developed and maintained **150+ automated test scripts** covering fund transfers, bill payments, account management, and transaction history.
+- 🔁 Integrated tests into **Jenkins CI/CD** for daily regression across multiple builds and device configurations.
+- 🐳 Ran parallel execution on **Docker** across **10+ emulators and real devices**.
+- 🔌 Validated backend services with **REST Assured and Postman**, and load-tested banking services with **JMeter**.
+- 🛡️ Added **OWASP ZAP** security checks for authentication, session handling, and sensitive financial data.
+- 📊 Built reporting with **ExtentReports and TestNG**, and managed defect tracking in **JIRA**.
 
-### <img src="https://img.shields.io/badge/Intuit-236CFF?style=flat-square&logo=intuit&logoColor=white" alt="Intuit" /> Associate Software Engineer
+### <img src="https://img.shields.io/badge/Capgemini-0070AD?style=flat-square&logo=capgemini&logoColor=white" alt="Capgemini" /> QA Automation Engineer
 `Jan 2023 – Feb 2024`
 
-- 🧾 Developed **Java 17** components for transaction validation and payment status tracking.
-- 🔌 Built **Spring Boot** REST APIs for invoices, transactions, and payment updates.
-- 🗄️ Optimized SQL queries and indexing, reducing query execution time by **25%**.
-- 🔍 Implemented reconciliation checks for duplicate records and payment mismatches, improving accuracy by **15%**.
-- ✅ Expanded automated testing with **JUnit** and **Mockito**, increasing coverage from **65% → 82%**.
+- 🏗️ Built a modular **Selenium + TestNG + Java** framework, achieving **92% functional automation coverage**.
+- 🔌 Automated **450+ REST API endpoints** with REST Assured and Postman, cutting testing turnaround by **45%**.
+- ⏱️ Set up nightly **Jenkins** pipelines, reducing manual regression effort by **55%** and execution time by **75%**.
+- 🚦 Load tested with **JMeter** at **8,000+ concurrent users**, improving page response times by **32%**.
+- 🌐 Ran cross-browser tests with **Selenium Grid and Docker**, reducing compatibility defects by **35%**.
+- 📱 Automated Android and iOS flows with **Appium**, reducing manual mobile testing by **65%**.
+- 🥒 Wrote BDD tests with **Cucumber and Gherkin**, and found and helped fix **18+ vulnerabilities** with OWASP ZAP and SonarQube.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages & Frontend**
+**Languages & Core**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,py,js,ts,html,css,react,nextjs,nodejs&perline=9" alt="Languages and frontend" />
+  <img src="https://skillicons.dev/icons?i=java,py,js,cs,bash,linux,git,github&perline=8" alt="Languages and core" />
 </p>
 
-**Backend & Databases**
+**CI/CD, Cloud & Databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,fastapi,graphql,kafka,rabbitmq,postgres,mysql,mongodb,redis&perline=9" alt="Backend and databases" />
+  <img src="https://skillicons.dev/icons?i=jenkins,gitlab,docker,kubernetes,aws,postgres,mysql&perline=7" alt="CI/CD, cloud and databases" />
 </p>
 
-**Cloud & Tools**
+**Testing & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,jenkins,githubactions,maven,git,idea,postman,pytorch,opencv&perline=10" alt="Cloud and tools" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🤖 Cliffe AI — College Information Assistant
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
-A full-stack RAG assistant designed to answer university questions using retrieved website content. *In development (2026–present).*
-
-### ⏱️ Concurrent Job Scheduler
-![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-6DB33F?style=flat-square&logo=spring&logoColor=white)
-
-A priority-based scheduler with four worker threads, semaphores, retry handling, exponential backoff, and job-monitoring APIs.
-
-### 🧠 TinyTextGPT — Transformer Language Model
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-
-A decoder-only Transformer with multi-head attention, custom BPE tokenization, and training on Project Gutenberg text. *(2025)*
-
-### 🍄 Mario Reinforcement Learning Agent
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-A Mario-playing agent using Dueling Double DQN, image preprocessing, and multithreaded experience collection. *(2025)*
-
----
-
-## 🎓 Education & Certifications
-
-- 🏫 **B.S. in Computer Science** (Minor in Mathematics) — Youngstown State University
-- 📜 **Certifications:** Python (HackerRank) · Java and Spring Framework (Simplilearn)
-
----
-
-
-<p align="center"><i>Learn it. Build it. Ship it.</i> 🚢</p>
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+  <img src="https://img.shields.io/badge/Appium-EE376A?style=flat-square&logo=appium&logoColor=white" alt="Appium" />
+  <img src="https://img.shields.io/badge/TestNG-FF6600?style=flat-square" alt="TestNG" />
+  <img src="https://img.shields.io/badge/Cucumber-23D96C?style=flat-square&logo=cucumber&logoColor=white" alt="Cucumber" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white" alt="JMeter" />
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/TestRail-65C179?style=flat-square" alt="TestRail" />
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" alt="SonarQube" />
