@@ -1,6 +1,6 @@
 <!-- Keep your banner image in the root of your GitHub profile repository. -->
 <p align="center">
-  <img src="Abstract Technology Profile LinkedIn Banner.png" alt="Technology banner" width="100%" />
+  <img src="White Minimalist Profile LinkedIn Banner.png" alt="Technology banner" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm Aayush Kumar Singh 👋</h1>
